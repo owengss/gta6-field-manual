@@ -253,7 +253,7 @@ html{scroll-padding-top:124px}
     <span class="nav-tag" id="navtag">STATIC · NO LOGIN</span><details class="langmenu"><summary>LANG · EN <b>▾</b></summary><div class="langitems"><a href="index.html" class="on">English</a><a href="zh.html">中文</a></div></details>
   </div>
   <div class="nav-search">
-    <input id="q" type="search" autocomplete="off" placeholder="Search 15 pages — safes, guns, trophies, animals, payouts…">
+    <input id="q" type="search" autocomplete="off" placeholder="Search 37 pages — safes, guns, trophies, animals, payouts…">
     <span class="qcount" id="qcount"></span>
   </div>
   <div id="qres"></div>
@@ -1590,10 +1590,9 @@ var ROUTES = {
   'codes':{t:'Codes',f:pgCodes},
   'trophies':{t:'Trophies',f:pgTrophies},
   'endings':{t:'Endings',f:pgEndings},
-  'facts':{t:'Fact check',f:pgFacts},
-  'sources':{t:'Sources',f:pgSources}
+  'facts':{t:'Fact check',f:pgFacts}
 };
-var ORDER = ['','story','completion','robberies','money','side','world','mechanics','garage','arsenal','codes','trophies','endings','facts','sources'];
+var ORDER = ['','story','completion','robberies','money','side','world','mechanics','garage','arsenal','codes','trophies','endings','facts'];
 
 /* ---- site-wide search over all pages ---- */
 var SEARCH_CACHE = null;
@@ -1649,7 +1648,7 @@ function currentKey(){
   return ROUTES[h] ? h : '';
 }
 
-var PAGE_URL = {'': 'index.html','story': 'story.html','completion': '100-percent.html','robberies': 'robberies.html','money': 'money.html','side': 'side-missions.html','world': 'map.html','mechanics': 'mechanics.html','garage': 'vehicles.html','arsenal': 'weapons.html','codes': 'codes.html','trophies': 'trophies.html','endings': 'endings.html','facts': 'fact-check.html','sources': 'sources.html'};
+var PAGE_URL = {'': 'index.html','story': 'story.html','completion': '100-percent.html','robberies': 'robberies.html','money': 'money.html','side': 'side-missions.html','world': 'map.html','mechanics': 'mechanics.html','garage': 'vehicles.html','arsenal': 'weapons.html','codes': 'codes.html','trophies': 'trophies.html','endings': 'endings.html','facts': 'fact-check.html'};
 function buildNav(key){
   document.getElementById('navlinks').innerHTML = ORDER.map(function(k){
     var label = ROUTES[k].t;
