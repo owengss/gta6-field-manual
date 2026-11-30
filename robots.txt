@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://4mh64wddm7q1t.doubao.link/app/app_17k0jnnt60k/sitemap.xml
+Sitemap: https://owengss.github.io/gta6-field-manual/sitemap.xml
