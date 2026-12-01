@@ -1771,7 +1771,7 @@ function buildAll(){
   var app = document.getElementById('app');
   if(app.getAttribute('data-prerendered') !== '1'){
     app.innerHTML = ORDER.map(function(k){
-      return '<section class="pgsec" id="'+secId(k)+'" data-key="'+k+'">'+ROUTES[k].f()+'</section>';
+      return '<section class="pgsec" id="'+secId(k)+'" data-key="'+k+'">'+ROUTES[k].f()+'<div class="jump" data-k="down"><!-- guidekit:cluster-down --><b>ANSWERED IN DETAIL</b> <a href="weapon-count.html">How many weapons: 66, 130 or 196</a> · <a href="rifle-choice.html">Which rifle to buy</a> · <a href="gun-shop-stock.html">Which shop stocks what</a></div></section>';
     }).join('');
   }
   app.setAttribute('data-prerendered','1');

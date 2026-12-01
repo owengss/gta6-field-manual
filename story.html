@@ -261,7 +261,7 @@ body{background-color:#07080b;background-image:linear-gradient(rgba(7,8,11,.90),
     <input id="q" type="search" autocomplete="off" placeholder="Search 36 pages — safes, guns, trophies, animals, payouts…">
     <span
 <div class="jump"><b>GO DEEPER</b><a href="mission-count.html">91 or 93 missions?</a><a href="progress-systems.html">three progress lists</a><a href="endings.html">endings</a></div>
-<h1 class="art-h1">The story: all 91 missions in the order the game ships them</h1>
+</div></header><h1 class="art-h1">The story: all 91 missions in the order the game ships them</h1>
 <p class="lede">Ninety-one missions, five chapters, one order. The list below is the shipped order rather than a walkthrough: every mission numbered where it falls, the chapter breaks marked, and the two optional Billy jobs pointed out, because they’re the reason half the internet says 93.</p>
 <div class="qa"><b>The count.</b> 91 = prologue 1 + chapter 21 + 11 + 26 + 25 + 7. The in-game Story Recap shows 93 entries because Billy’s two Chapter 2 jobs sit in the same list; the mission count that matters for completion is 91.</div>
 <section class="sec"><div class="sec-head"><span class="sec-num">01</span><h2>GTA 6 mission list: all 91 in order</h2></div><p class="sub">Numbered in the shipped order: prologue, then 21, 11, 26, 25 and 7 — 91 mandatory missions. Chapter 1 is often quoted as 22 because the prologue is folded into it.</p>
@@ -1740,7 +1740,7 @@ function buildAll(){
   var app = document.getElementById('app');
   if(app.getAttribute('data-prerendered') !== '1'){
     app.innerHTML = ORDER.map(function(k){
-      return '<section class="pgsec" id="'+secId(k)+'" data-key="'+k+'">'+ROUTES[k].f()+'</section>';
+      return '<section class="pgsec" id="'+secId(k)+'" data-key="'+k+'">'+ROUTES[k].f()+'<div class="jump" data-k="down"><!-- guidekit:cluster-down --><b>ANSWERED IN DETAIL</b> <a href="mission-count.html">91 total, 17 or 19 critical</a> · <a href="patch-01002002.html">The patch number and its typo</a></div></section>';
     }).join('');
   }
   app.setAttribute('data-prerendered','1');

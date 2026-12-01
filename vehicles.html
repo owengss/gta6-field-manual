@@ -260,7 +260,7 @@ body{background-color:#07080b;background-image:linear-gradient(rgba(7,8,11,.90),
     <input id="q" type="search" autocomplete="off" placeholder="Search 36 pages — safes, guns, trophies, animals, payouts…">
     <span
 <div class="jump"><b>GO DEEPER</b><a href="vehicle-count.html">277, and 173 of them have names</a><a href="garage-cost.html">Eight garages, one unverifiable total</a></div>
-<h1 class="art-h1">Vehicles and weapons: 277 vehicles, 66 weapons, 24 gun shops</h1>
+</div></header><h1 class="art-h1">Vehicles and weapons: 277 vehicles, 66 weapons, 24 gun shops</h1>
 <p class="lede">Two hundred and seventy-seven base vehicles, 66 weapons, 24 gun shops — and one rule that changes how the whole garage side of the game works: ownership here is <b>registration, not possession</b>. A car you stole isn’t yours until it’s on a paper somewhere.</p>
 <div class="qa"><b>The three counts.</b> 277 base models, plus 280 Standout Vehicles, which is 557 once variants are counted. 100% only asks you to <b>scan 200 of the 277</b> base models and hold 50 of the 66 weapons.</div>
 <section class="sec"><div class="sec-head"><span class="sec-num">01</span><h2>The roster, and what a vehicle class means</h2></div><p class="sub">277 vehicles, 66 standard weapons, 24 gun shops and one rule: ownership is registration, not possession.</p>
@@ -1734,7 +1734,7 @@ function buildAll(){
   var app = document.getElementById('app');
   if(app.getAttribute('data-prerendered') !== '1'){
     app.innerHTML = ORDER.map(function(k){
-      return '<section class="pgsec" id="'+secId(k)+'" data-key="'+k+'">'+ROUTES[k].f()+'</section>';
+      return '<section class="pgsec" id="'+secId(k)+'" data-key="'+k+'">'+ROUTES[k].f()+'<div class="jump" data-k="down"><!-- guidekit:cluster-down --><b>ANSWERED IN DETAIL</b> <a href="vehicle-count.html">277 vehicles by class</a> · <a href="garage-cost.html">Eight garages, $160,000</a></div></section>';
     }).join('');
   }
   app.setAttribute('data-prerendered','1');

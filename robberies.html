@@ -257,7 +257,7 @@ body{background-color:#07080b;background-image:linear-gradient(rgba(7,8,11,.90),
     <input id="q" type="search" autocomplete="off" placeholder="Search 36 pages — safes, guns, trophies, animals, payouts…">
     <span
 <div class="jump"><b>GO DEEPER</b><a href="cartel-heist-payout.html">A counter is not a payout</a><a href="vault-list.html">Eight vaults, one unlock</a></div>
-<h1 class="art-h1">Robberies and heists: 22 bank jobs, 39 gang operations, 91 stick-ups</h1>
+</div></header><h1 class="art-h1">Robberies and heists: 22 bank jobs, 39 gang operations, 91 stick-ups</h1>
 <p class="lede">Four numbers describe the crime side of this game: 22 bank jobs, 8 vaults, 39 gang operations and 91 stick-up targets. Only the 22 banks are required for 100%, and only the vaults are worth real money — the rest is income you can take or leave.</p>
 <div class="qa"><b>The one item.</b> Every marked bill you’ll ever steal is worthless until the <b>Dye Pack Jammer</b> from Credit Check is in hand. Without it the cash is evidence, not money.</div>
 <section class="sec"><div class="sec-head"><span class="sec-num">01</span><h2>Robberies & heists</h2></div><p class="sub">22 bank jobs, 39 gang operations, 91 stick-up targets, 35 smash-and-grabs and a fence network that turns stolen goods into cash. The only number that matters for 100% is 22 banks — but the vaults are also the best money in the game.</p>
@@ -1733,7 +1733,7 @@ function buildAll(){
   var app = document.getElementById('app');
   if(app.getAttribute('data-prerendered') !== '1'){
     app.innerHTML = ORDER.map(function(k){
-      return '<section class="pgsec" id="'+secId(k)+'" data-key="'+k+'">'+ROUTES[k].f()+'</section>';
+      return '<section class="pgsec" id="'+secId(k)+'" data-key="'+k+'">'+ROUTES[k].f()+'<div class="jump" data-k="down"><!-- guidekit:cluster-down --><b>ANSWERED IN DETAIL</b> <a href="vault-list.html">The eight vaults</a> · <a href="endgame-vault-loop.html">The five-minute loop</a> · <a href="cartel-heist-payout.html">What the Cartel Heist pays</a></div></section>';
     }).join('');
   }
   app.setAttribute('data-prerendered','1');

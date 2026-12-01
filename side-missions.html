@@ -253,7 +253,7 @@ body{background-color:#07080b;background-image:linear-gradient(rgba(7,8,11,.90),
     <input id="q" type="search" autocomplete="off" placeholder="Search 36 pages — safes, guns, trophies, animals, payouts…">
     <span
 <div class="jump"><b>GO DEEPER</b><a href="100-percent.html">100% checklist</a><a href="map.html">Wildlife</a><a href="trophies.html">Trophies</a></div>
-<h1 class="art-h1">Strangers and Freaks: twenty strands, and the eight that count</h1>
+</div></header><h1 class="art-h1">Strangers and Freaks: twenty strands, and the eight that count</h1>
 <p class="lede">Twenty side strands, and only eight of them matter for the trophy. That sounds like good news and it’s — except four of the twenty can be lost, and the game never tells you which eight it’s counting.</p>
 <div class="qa"><b>The rule that decides everything.</b> The trophy counts <b>strands, not jobs</b>: a five-job strand is worth exactly as much as a one-job strand. So the fastest route to Strangers and Freaks is eight short strands, not the longest ones.</div>
 <section class="sec"><div class="sec-head"><span class="sec-num">01</span><h2>Twenty strands, and how the contact system works</h2></div><p class="sub">Twenty side strands. The trophy needs eight specific ones: six are confirmed, two more are PowerPyx-only, and four strands can be lost.</p>
@@ -1720,7 +1720,7 @@ function buildAll(){
   var app = document.getElementById('app');
   if(app.getAttribute('data-prerendered') !== '1'){
     app.innerHTML = ORDER.map(function(k){
-      return '<section class="pgsec" id="'+secId(k)+'" data-key="'+k+'">'+ROUTES[k].f()+'</section>';
+      return '<section class="pgsec" id="'+secId(k)+'" data-key="'+k+'">'+ROUTES[k].f()+'<div class="jump" data-k="down"><!-- guidekit:cluster-down --><b>ANSWERED IN DETAIL</b> <a href="golf-vs-mini-golf.html">Two golf activities in one row</a></div></section>';
     }).join('');
   }
   app.setAttribute('data-prerendered','1');

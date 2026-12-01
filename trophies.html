@@ -257,7 +257,7 @@ body{background-color:#07080b;background-image:linear-gradient(rgba(7,8,11,.90),
     <input id="q" type="search" autocomplete="off" placeholder="Search 36 pages — safes, guns, trophies, animals, payouts…">
     <span
 <div class="jump"><b>GO DEEPER</b><a href="trophy-breakdown.html">trophy tiers</a><a href="progress-systems.html">progress lists</a><a href="100-percent.html">100% checklist</a></div>
-<h1 class="art-h1">Trophies: all 55, and what each one costs</h1>
+</div></header><h1 class="art-h1">Trophies: all 55, and what each one costs</h1>
 <p class="lede">Fifty-five trophies, one platinum, and a length problem rather than a difficulty problem: nearly everything here is easy and almost nothing is short. The order you take them in decides whether you finish in one run or three.</p>
 <div class="qa"><b>The shape.</b> 1 platinum at 100% completion, 2 gold, 6 silver, 46 bronze — 1,000 Gamerscore with the platinum worth 0G. No multiplayer, no difficulty trophies, no New Game+. The only missables are tied to side-strand finales and two hidden story stunts.</div>
 <section class="sec"><div class="sec-head"><span class="sec-num">01</span><h2>GTA 6 trophy guide</h2></div><p class="sub">55 trophies: 1 platinum, 2 gold, 6 silver, 46 bronze. The full list with conditions, plus the trophies that quietly cost you a second playthrough.</p>
@@ -1736,7 +1736,7 @@ function buildAll(){
   var app = document.getElementById('app');
   if(app.getAttribute('data-prerendered') !== '1'){
     app.innerHTML = ORDER.map(function(k){
-      return '<section class="pgsec" id="'+secId(k)+'" data-key="'+k+'">'+ROUTES[k].f()+'</section>';
+      return '<section class="pgsec" id="'+secId(k)+'" data-key="'+k+'">'+ROUTES[k].f()+'<div class="jump" data-k="down"><!-- guidekit:cluster-down --><b>ANSWERED IN DETAIL</b> <a href="trophy-breakdown.html">55 by type, and the platinum order</a></div></section>';
     }).join('');
   }
   app.setAttribute('data-prerendered','1');
