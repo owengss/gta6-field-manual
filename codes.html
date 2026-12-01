@@ -274,12 +274,7 @@ body{background-color:#07080b;background-image:linear-gradient(rgba(7,8,11,.90),
 <p class="artp">If a code you copied doesn’t open the thing, check the marker before assuming the guide is wrong. On the rerolled entries the number you need is in your world, on a note or a screen, and no website can supply it.</p>
 </section>
 
-<section class="sec"><div class="sec-head"><span class="sec-num">04</span><h2>How cheats work, and what they cost</h2></div>
-<p class="artp">Cheats unlock in two layers, so a lot of players think they’re missing something. First, finish the main story to open the Cheats menu at all. Second, each cheat has its own requirement on top of that — Body Armor wants 100 workouts, No Reload wants 25 shooting-range golds — so a finished save still doesn’t have everything.</p>
-<p class="artp">Entering one is a phone ritual: open the phone with the d-pad up button, then on PS5 hold <b>L1</b> and press <b>R1</b> (Xbox: hold <b>LB</b>, press <b>RB</b>), then tap the sequence. Sequences are identical on both consoles.</p>
-<p class="artp">The cost is the same as it has always been: while a cheat is active you can’t save, and trophies are off for that session. Which is why the sane way to use them is a throwaway save, never the file you plan to finish. And the two things that don’t exist, despite what search results promise, are phone-number cheats and god mode.</p>
-<p class="artp">Only 10 of the 18 documented cheats have a published sequence. The rest are either undiscovered or listed as TBA by every outlet that has the game — so a site printing a full 61-code list with phone numbers is recycling GTA V’s table, and those numbers do nothing here.</p>
-</section>
+<section class="sec"><div class="sec-head"><h2>Cheats work differently, and they have their own page</h2></div><p class="artp">Cheats in GTA 6 are d-pad sequences, not phone numbers. They unlock in two layers: the menu opens after the story, and each cheat carries its own requirement before it fires. Ten of the eighteen documented cheats have a published sequence, eight do not, and an active cheat switches saving and trophies off for that session.</p><div class="jump"><b>READ NEXT</b> <a href="cheats.html">All 18 documented cheats, and the 10 with sequences</a></div></section>
 <section class="sec"><div class="xrel"><b>Deep dives:</b> <a href="safe-codes-fixed.html">Fifty codes, three behaviours</a></div><div class="xrel"><b>Related:</b> <a href="robberies.html">Vault codes</a> · <a href="100-percent.html">100% checklist</a> · <a href="fact-check.html">Fact check</a></div></section></main>
 
 <footer>
@@ -1732,7 +1727,7 @@ function buildAll(){
   var app = document.getElementById('app');
   if(app.getAttribute('data-prerendered') !== '1'){
     app.innerHTML = ORDER.map(function(k){
-      return '<section class="pgsec" id="'+secId(k)+'" data-key="'+k+'">'+ROUTES[k].f()+'<div class="jump" data-k="down"><!-- guidekit:cluster-down --><b>ANSWERED IN DETAIL</b> <a href="safe-codes-fixed.html">Which codes are fixed, which reroll</a></div></section>';
+      return '<section class="pgsec" id="'+secId(k)+'" data-key="'+k+'">'+ROUTES[k].f()+'<div class="jump" data-k="down"><!-- guidekit:cluster-down --><b>ANSWERED IN DETAIL</b> <a href="safe-codes-fixed.html">Which codes are fixed, which reroll</a> · <a href="cheats.html">All 18 cheats, 10 with sequences</a></div></section>';
     }).join('');
   }
   app.setAttribute('data-prerendered','1');
